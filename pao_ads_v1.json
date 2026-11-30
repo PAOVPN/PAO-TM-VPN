@@ -1,29 +1,41 @@
 {
-  "version": 1,
-  "notice": " Google Dns Bypass StarLinkOid Bypass StarLinkNew Bypass Dtac Game package DtacTrue Twitter package",
+  "version": 2,
+  "notice": "Google Dns Bypass StarLink Oid Bypass StarLink New Bypass Dtac Game package DtacTrue Twitter package", Update လုပ်ပြီးပါပြီ",
   "servers": [
     {
-      "name": "Google DnsBypass",
+      "country": "Thailand 🇹🇭",
+      "name": "TH Server 01",
+      "network": "Google DnsBypass",
       "config": "paolock://AbhzsZugNIEO_bspKxIZ1BVKd7iUcaFKv4HT-PVl4mlWpmczMl5Br85sRPSoRGfSN8lAF3YY3Z9yg9b-S_ijueNa5WnYJF7LfLb3rUbKm4nWCgr6zKOrwka9wT9m0SsKXuJZGz30mlxMP0qdVaxWMf4w3DTsKPUfRwG9NNpdkrS47oeOwbGnuKOtg62cW_cW8NFHFE6FmJndLikNwqTc5of_xnWT-dFXGkjV8v0uaa6udVpyuQdeNF0tJpBDS89Sv8I6RdSwMAYKLRAMh_K0K-v19FjLiLfCuvFald-vTSw5Sods04gtrdk3JB28yxoxCUDgHqGbXARz7u23KDmoUZjMxCTowhN_tI_vCT6a856Z5WUsAY5oUmf1cXSrYrvo_MSfO9OxZBlYeChAlFVL7TvhV-w8mwlzTU8jfSApWlJjIFv91YSXuodqhPiJRoRCjTvaYwm4ybgbO2Slf1ngAaChIO1zfv9uK8c78TXzeROWsOdZHCyamBuJATyWc4iOcfxYfU9USzq0kgZdOJ_AOz3XPVBRnb2esdTMOcM_Yy5pbWln3wC8Gw2AbSx_fCMwnt_yXUJTTju25iUy53U3AOh8F8wiZA642fFy7uW3ndEY2eKMv0jVJbjFCPszGHmD_MGj1mKx7tdEQarv4TSGoqhGHnpeTFmxd1sWl_eKknuSEkuXsAUWvGUOAXY1xni_pT0xGGhM714D6D0md3g1uAcg6n-kFOX4T44w9Bn_t_byUJlrg7B0wxOaLR_78lMrSIeGp0Rw7tNUwWlY9adaGAKmSTVYndy35Ql3VFFEN3ZXsZsoNyR5uCXIIitjoNw568BOySnTHN5UzR6GGRLTHyjRfmz6cRojytOvGgrPPXbFvNF0M_FzoxtCk08o3hoZRKfpRTc4"
     },
     {
-      "name": "StarLink New Bypass",
+      "country": "Singapore 🇸🇬",
+      "name": "SG Server 02",
+      "network": "StarLink New Bypass",
       "config": "paolock://AfifZ9tS6pUduHTgTqYNOHrulv_6TcKNYLVu1iqo2T_RkSEtcma0FMZbvKXF5DxabQJ3fRw-cYCySCYR0FjtLNI67GSCqbrJ92GNRU7ygBbKmnQDNkn7BaeeF9tmSm3c4gpHd5hLKFnNet0fVTZSmSdOK_IIFxDmuOUefpx7aAlnUEekgyA5VUV9WJPF5QXqW6gymu2TQQGaibMiEVJBMc28FgynWGntR2-HcTiFQI05a0C6CZ5CZkWOlXokeR575O-5CWUL-GsVRspqX1ZCN3OoGfZa0w4C7NUgRJj0QzaY8ve5miXQZPqkGMMhVRnu1sSJMO-SM3j_9bGYxteDqMhFol8b7fhn5QQ_hCJQwaZPnyRkFV5YHV5dYR1miC85k9cK28NqRXPyCJuflLilhnZCHsVbB6aLsHA328dapcvFafDeDBTVD-D5VVWsbIEf8av7NTZDc4WCDShQk4ABkcyIn-Ic6AwSkmUt_KyMSxlsvqRgHR7Byva_XaPOF3A2EDEV9d_4kysmZ7JidEAXBOCl2AuYweKSRQFmZKEpIKuN2aN4ms3vU9kpGrZMhkc7KUH_egErm72467mBJ3IhWZfBAnZ0OIjzywKxVXkKjd-nWWcr3PgN4TH39_rz53BOpbSdYha1OfnQ57QXFD4HuWB5l0EBOVspKn8GtOhwFr6WmsustKPy0VIP7-GgRS5y-uNivcgu1pnkFCpl9bEdiQ8N8Myo7fJKPxmCfddrAz-_fmxuzzgYf7oAguVzp0ML2OJijfYV5MkvINPlyb1Q_cqZ2ZOAwtiD4sQ8bZVrk0sCjKui1wvxw_kyg2hoiCbGqvA8PDYHfcdAfVrUci62A-mXj76sTkvQCjffu3vrrYgo_MJpDQ"
     },
     {
-      "name": "StarLinkOidBypass",
+      "country": "Singapore 🇸🇬",
+      "name": "SG Server 02",
+      "network": "Star Link Oid Bypass",
       "config": "paolock://Aba_nNAQP22SqUhrnPkhWJM12-nscfXTyxk0Q24jSELktkOoxiC7BPjSUVLmXRpkvCOdnP7ziU-7nYrcL-1kbP4fLaeLTrbRO2updMvc2GA3BFQiN9ZVkSZT9S26F7PKEg0CEWDQ-2ge3ezy5EFXvfcBKdS3QoV9tNMgz3Ghx4LMuwXCUnkhYzRaRnL-6wf3ewhV-axyy6Lvvhmly1qpDr5SWjAZ-XOw3fPDiQm_wnfUG6vCtAMjnb2bBxKMDFYm6G5bFdOFHfcG413uz4qr5smCPH4t8oIcHJ1fOMjfNv1-VqPRHu90Ut50Jb_AOclAHiZo4PckUD8yjyRRF75Hc5Hke7sx2iDpWmwrxCuGr58c9BAbCl15PRfZnCMruxMBzL9jHBIMNjKezyjS1dF_KMJKhocsZxNbvuWOuTk4o4JdN8x47k7IuIUvKDgQp_sDGUjVYOIh4od0-DW3BtCYS0bFJt3mNV3qO56PyKf2ePY_xDgzctcO3m7uuYOoAaanDcIrWfGKsZZ2nyYqsctDDsLSe0_Aze4GXCU4jJXR2TTBDnKMl996gTFrk_tQ9j2xX7Rp2NtSR3R4Cf-Kh4SHoNLvWS_8y_R9Y_83iNenOcWj4I4BoDLjVgZuRkdidSge7i5nZ0dXxyMyg6Seb_Tffc_Bc_zeoU25aLUiByqotk48hq9IbqBp1633RNx6gTHSyL1Ux6FRTedM-cAYmYfVA--slmv0nSlWr-o4Hb6QyYSftuBeGSEobUeRXCB1oJH5gYTFOpbxwutiwidzOu22BYF0Uw"
     },
     {
-      "name": "Dtac 🎮 package",
+      "country": "Singapore 🇸🇬",
+      "name": "SG Server 02",
+      "network": "Dtac 🎮 package",
       "config": "paolock://AVQdM8DuDkhTB1DvukOw8bro7whMeti5EkxmVDBKFYxRj6CA-NKNuy0KPak-X364m9SaGeSBbEV6Fb5Rx1j1uFG3iQI3awxmgwvljK7DubRuKE2_WhdQYCWZOpkUMvRbNehRGNOl-0rh0r9gTAhTYq6Vl3puUKvktTMgUGQ9GIHPFyyYtZztlOursxorMFAr7g5lVbCecco9ZBM-PuvdXju0yuPvAJ6jzX0SDI_j5AbkhB4dPvLrkBeem4y71WMo6ep_zx0dfsM2xmvN3YEZC6PK_u1JfRLv5Atc3Ft7JTnzwhVIvcWhPuhXqmZdjk3M2WmbJ14WMAtdl7h7HHBV120skp_-TDTLcAFuhvtfMvEInfNx-yNRGfdv433-A-bZ0vo9cwk7gfMEr-p3_SoxB4u09DWZeuN9_XBKuUyILWoHQRWDYmrOeXggK-STlKQIfHvl1ZQp0fYtUXTcXoLAgARoCGdSdPdzJDmWAJU5CFJDRQPoqt6VUZabXfBwsd0635BmxbNQNfdJ1zJYxWXT1FLBBW-PyMz6_uVhxl5-O6L3ollDoiIvrbae3SSEJ2WAPcEuZrn0xa5X8Gmq2KvXNP-8UnolRoMATdQcvw8aOLAXmj85CtN2S6tmgaW1JW-OH1ZJoSV8Q38sQoZPJmLLYaB8GOdjJIkwb6lWuFBJLqhEi1QmM0tZPF5vRIwCWyj3DAv2DCq12ZUrmL0YkD_MXHUZbusqs2BmhgH0WjqDRpg72fLdIuCsVL2--NU0keGTndV2UG5Y6ojWJ8aIFHfw1UW1kYv3vGyv0J2jvKJTeaTZvPHT6FUJC7SN9CrVNChwp3VQdPoFSO1VNsHYqx7AZl3DPxm3wDT6PfMLnxK6Gyn32-Qyrq9fdxzCISzOwkN5RLvkxl6fErDFPkiuq_Bev2eJhOeNjBDT48-ZKi0ltUTrOXYNTpXxbk-1"
     },
     {
-      "name": "Dtac 🎮 package",
+      "country": "Singapore 🇸🇬",
+      "name": "SG Server 02",
+      "network": "Dtac 🎮 package",
       "config": "paolock://AcHA87vWYJpPhyncW5iii26r_EYUi8_Czb819mGe7Vqqwt-SscCxWKEl4QV0f2U9bgUqHFTbvPI4mkD9bMCGSe4JojvMIbW-dpWsR5j3ecWT67I-2xrh_dZfSNKwKfsGM8uBt5XdozQZJhHu5uOTcCWsGK5qUkNsIDyh_Fw6bdqqTyHpjJpfE6WtnTEt0qN--XZUHBmGBFc1tA_V_OsxtqAfiiQ0FrbGy6qrQugXWv7CQYucX82nOj7cj29NR8Zk5fUH4CfmqKnisNilU5UqZXJZfYZlcFumNYeAKja4w_gE5xZOSEpf1YaI003ZEIxKnwDlErYU5Mhqo0CXAqjtwoZwpigSznmaUnJcx0ZgkoesGCVVzvAvUqIAawZe8VOOuLJklkztAU6a3AGPwUVGf3zZvCu4_Y23jCvSOiCN5gE0xshIF0kBDAIWg9wlq9lakEvkTqT0y_jIQ4A7Gxa7bf2zLMVDhxTllK3z0yIU6D_9m0BMJ86kXc3LELC3gpSZ6z24QPU5kzavHraR0qhBhr52cyYI4cNMh93VGC8biLbEiHBuNeULxPWo5Cdjvlt1K1AxyzpnAn9b4_Fm6iFVqOxpyRybkAoYarlK8_Vo1Gn8s2smcKoUgcbcioMfCFsn5iNh0VksiOxJHPFXrqxpIVOTVZPfGTZn7LwURcg-NebZ4shnuOrrG2hqwEykh59UcKKBN1vgZ2sS0CT-eUWoTVdHHTdyZ1amLY2IAJisf_3yi2XOwRy2WtkQHYoAe4g8AMQAxLuVp801voGpCKyGHNcW9usyELrnteg5M64z-dj9W1PVERuIE7Hz5VbjmiplqO86CFphSvQWfkeIYLgFCYHq5MhJJDyFg9AIuW8AJ4uv-uLveywCIxwEhFkHJaWLoPjMWMIN18ow_9Leo-d15sL-V5e8nM80gyO80QHyOmFEo2vUrFvU9MWfWtZUZZAd0T6Y7ugPS5SvpOBcgkyHB1osr_LuBIrJ4V2Q3YL8cQvhdmyPR8JiIjSluQ"
     },
     {
-      "name": "DtacTrue Twitter package",
+      "country": "Thailand 🇹🇭",
+      "name": "TH Server 03",
+      "network": "Dtac True Twitter Package 
       "config": "paolock://AZlTSGVTbn5bgaiS5goNSvCNxDYhVcP8_n5-jDbGQ7BnJ3fxFSSjHXUy4ExzGy-Tq4j3lgfWgEdn1YYM0WIAwEDN8svhX_8UjlZrFvryMSkIOIRdAp6Fmu_PVf_KkWvfgRoRIDlTjOatAIqSvzfnxad-UTvC47cX9iD3sGVOK23LV4N8FY6TMq89v8Ux-MgHHPIy_JWe_mI0xNCQkw2aaMnB8oHVIgte6IDYXid-zDhSHQCHG_gKos3PcwjrZNrfU5TSZHqiyjA4_QjguF3Hywrp5u4lsISePpFOlnnYpW756FfSs1WH8vNEUjC7fjjTu7oPMxaKtrnkON2u7UKaIHqgDY8UPtHu1zB8FOjxvSrJDoWU6XHoLyRgFi5hOm3deQcrJiJflNLJybgcIMPoR34jFqh5gFBLNcAaSOg2bhMMN0OZWfZNgOYZfetDx-_SchKLhQWKoolK0l2-AXxPNxz2XGpMu29NszXu0EqDmbs3QT6uwqzCz-HqpdVPdwKOlFN8CGHU4E-ntNlHa3BT9VMhGg2FWE7HZk6x3Bq7IvCCK76ItVHsIW4KbMYeCeeMca5-vbxcE6nsHc-7JbQjqLAhG0K1DC35hiS1XDpYjWrtefpv5amf03dd9siTg1Va-PCjpb-3ycfGhLRIx3nJ57WCwaoaHqWaZTti71gp066p1wZNXR2GlT3AU5M49QKoFN30bg-Er2H5bEp3W3KOFW2kvPWD_36Gw9PwF6e47IJOakLLN-tiKMkYKfjkWV8uq2HkTB_XHMUHaqOyZe__j3DD-7efYNO7btGZkoos2HRhcIUFqkE_Ktk6WQi4heekxaOhgUVoKuiB7MxK_a6_DNqXG0GK9xnb3p81vjjizlrtcDjWrvjiN-_zVr0jAVZgU9Tty349sld78jjX3PikN2y3kD1evWBHe48ufEvOY6xKr_5xPjhUtv4TF_4YOA6FI012YSmoBwlEtB95bB636xtITEKemJ0EWv-rVoD_Rx-pg0F9MVwbMxplp_1rQpo"
     }
   ]
