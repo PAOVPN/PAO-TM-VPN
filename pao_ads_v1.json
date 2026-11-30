@@ -1,25 +1,35 @@
 {
-  "version": 3,
+  "version": 1,
   "notice": " Google Dns Bypass StarLinkOid Bypass StarLinkNew Bypass Dtac Game package DtacTrue Twitter package",Update လုပ်ပြီးပါပြီ",
   "servers": [
     {
-      "name": "Google DnsBypass",
+     "country": "Thailand 🇹🇭",
+      "name": "TH Server 01",
+      "network": "Google DnsBypass",
       "config": "paolock://AbhzsZugNIEO_bspKxIZ1BVKd7iUcaFKv4HT-PVl4mlWpmczMl5Br85sRPSoRGfSN8lAF3YY3Z9yg9b-S_ijueNa5WnYJF7LfLb3rUbKm4nWCgr6zKOrwka9wT9m0SsKXuJZGz30mlxMP0qdVaxWMf4w3DTsKPUfRwG9NNpdkrS47oeOwbGnuKOtg62cW_cW8NFHFE6FmJndLikNwqTc5of_xnWT-dFXGkjV8v0uaa6udVpyuQdeNF0tJpBDS89Sv8I6RdSwMAYKLRAMh_K0K-v19FjLiLfCuvFald-vTSw5Sods04gtrdk3JB28yxoxCUDgHqGbXARz7u23KDmoUZjMxCTowhN_tI_vCT6a856Z5WUsAY5oUmf1cXSrYrvo_MSfO9OxZBlYeChAlFVL7TvhV-w8mwlzTU8jfSApWlJjIFv91YSXuodqhPiJRoRCjTvaYwm4ybgbO2Slf1ngAaChIO1zfv9uK8c78TXzeROWsOdZHCyamBuJATyWc4iOcfxYfU9USzq0kgZdOJ_AOz3XPVBRnb2esdTMOcM_Yy5pbWln3wC8Gw2AbSx_fCMwnt_yXUJTTju25iUy53U3AOh8F8wiZA642fFy7uW3ndEY2eKMv0jVJbjFCPszGHmD_MGj1mKx7tdEQarv4TSGoqhGHnpeTFmxd1sWl_eKknuSEkuXsAUWvGUOAXY1xni_pT0xGGhM714D6D0md3g1uAcg6n-kFOX4T44w9Bn_t_byUJlrg7B0wxOaLR_78lMrSIeGp0Rw7tNUwWlY9adaGAKmSTVYndy35Ql3VFFEN3ZXsZsoNyR5uCXIIitjoNw568BOySnTHN5UzR6GGRLTHyjRfmz6cRojytOvGgrPPXbFvNF0M_FzoxtCk08o3hoZRKfpRTc4"
     },
     {
-      "name": "StarLink New Bypass",
+     "country": "Thailand 🇹🇭",
+      "name": "TH Server 01",
+      "network":"StarLink New Bypass",
       "config": "paolock://AfifZ9tS6pUduHTgTqYNOHrulv_6TcKNYLVu1iqo2T_RkSEtcma0FMZbvKXF5DxabQJ3fRw-cYCySCYR0FjtLNI67GSCqbrJ92GNRU7ygBbKmnQDNkn7BaeeF9tmSm3c4gpHd5hLKFnNet0fVTZSmSdOK_IIFxDmuOUefpx7aAlnUEekgyA5VUV9WJPF5QXqW6gymu2TQQGaibMiEVJBMc28FgynWGntR2-HcTiFQI05a0C6CZ5CZkWOlXokeR575O-5CWUL-GsVRspqX1ZCN3OoGfZa0w4C7NUgRJj0QzaY8ve5miXQZPqkGMMhVRnu1sSJMO-SM3j_9bGYxteDqMhFol8b7fhn5QQ_hCJQwaZPnyRkFV5YHV5dYR1miC85k9cK28NqRXPyCJuflLilhnZCHsVbB6aLsHA328dapcvFafDeDBTVD-D5VVWsbIEf8av7NTZDc4WCDShQk4ABkcyIn-Ic6AwSkmUt_KyMSxlsvqRgHR7Byva_XaPOF3A2EDEV9d_4kysmZ7JidEAXBOCl2AuYweKSRQFmZKEpIKuN2aN4ms3vU9kpGrZMhkc7KUH_egErm72467mBJ3IhWZfBAnZ0OIjzywKxVXkKjd-nWWcr3PgN4TH39_rz53BOpbSdYha1OfnQ57QXFD4HuWB5l0EBOVspKn8GtOhwFr6WmsustKPy0VIP7-GgRS5y-uNivcgu1pnkFCpl9bEdiQ8N8Myo7fJKPxmCfddrAz-_fmxuzzgYf7oAguVzp0ML2OJijfYV5MkvINPlyb1Q_cqZ2ZOAwtiD4sQ8bZVrk0sCjKui1wvxw_kyg2hoiCbGqvA8PDYHfcdAfVrUci62A-mXj76sTkvQCjffu3vrrYgo_MJpDQ"
     },
     {
-      "name": "StarLinkOidBypass",
+     "country": "Thailand 🇹🇭",
+      "name": "TH Server 01",
+      "network": "StarLink Oid Bypass",
       "config": "paolock://Aba_nNAQP22SqUhrnPkhWJM12-nscfXTyxk0Q24jSELktkOoxiC7BPjSUVLmXRpkvCOdnP7ziU-7nYrcL-1kbP4fLaeLTrbRO2updMvc2GA3BFQiN9ZVkSZT9S26F7PKEg0CEWDQ-2ge3ezy5EFXvfcBKdS3QoV9tNMgz3Ghx4LMuwXCUnkhYzRaRnL-6wf3ewhV-axyy6Lvvhmly1qpDr5SWjAZ-XOw3fPDiQm_wnfUG6vCtAMjnb2bBxKMDFYm6G5bFdOFHfcG413uz4qr5smCPH4t8oIcHJ1fOMjfNv1-VqPRHu90Ut50Jb_AOclAHiZo4PckUD8yjyRRF75Hc5Hke7sx2iDpWmwrxCuGr58c9BAbCl15PRfZnCMruxMBzL9jHBIMNjKezyjS1dF_KMJKhocsZxNbvuWOuTk4o4JdN8x47k7IuIUvKDgQp_sDGUjVYOIh4od0-DW3BtCYS0bFJt3mNV3qO56PyKf2ePY_xDgzctcO3m7uuYOoAaanDcIrWfGKsZZ2nyYqsctDDsLSe0_Aze4GXCU4jJXR2TTBDnKMl996gTFrk_tQ9j2xX7Rp2NtSR3R4Cf-Kh4SHoNLvWS_8y_R9Y_83iNenOcWj4I4BoDLjVgZuRkdidSge7i5nZ0dXxyMyg6Seb_Tffc_Bc_zeoU25aLUiByqotk48hq9IbqBp1633RNx6gTHSyL1Ux6FRTedM-cAYmYfVA--slmv0nSlWr-o4Hb6QyYSftuBeGSEobUeRXCB1oJH5gYTFOpbxwutiwidzOu22BYF0Uw"
     },
     {
-      "name": "All Sim and Wifi Data",
+     "country": "Thailand 🇹🇭",
+      "name": "TH Server 01",
+      "network": "All Sim and Wifi Data",
       "config": "paolock://ASoTzpKUObJB7NsSjedaKmeeARleV550SRZgoI11U2sbR1zxvr87E_CGSbGHFnqa13W3DpXrAGQFuV8BmMhHKd_oHvz7FIWW0M-XtKX9lmm007LdRKDaHwQigHoyx_1qCCbqD8TJC5Vsew1UIiYimQvV1jCrTgtJoBa-BFxIBI7u0sF0R-3QWz6hL_7xR5wx-T9h_Fh5coD9X4JoODl76q8oCGRurp6KIets3cZeJcpvvmvQYJgv3BFYW3pngK5mplvouw0rlV24xkqBGDTkFbOKl94tAXX1nDz4xa9fpxlqXerIEXHIly_09lsql4adz32wPNlraA8cedG-Sr84UqNGQhKoR27SXwySbMXStKKJ8cdpYzLhKLYa6VqqIL-0t36zm6t-naFzKmyg2dKA36xCBK45vEOuZkScj2mp9kjzJW9Oou1BanxdjSrFIul6GnScLr_VgBwLgqfc_6nokQeF-rHaTzxQ-XhDGTKHa-Q9vHD04zduQwcmvboZMTrrx0g8TTJLE5hDHv5JlxDN-zoZUq7tUom2QYL33D5RPhr1tvtNbKKeEbkEaeBXIlaG0Z6Kd_jDED4zljgxmp8-_DZFAZ8pLYxjow2fmPF4yx-EPq2pdsXqGOQeLa0wsflB4xQNI1QQjgw-g1z_pWGQ1vCIisGcY8LYc7klIf3yRVZR0UqTM1RqkKrLZuefTpCwzRYw6XOQvGXevqV8cw8xcvDxpJiBrH5NQ88w_bh8fZEln7spsDtZWxqDojN8j10I6foBh_VtZT7rWRtUG080nYRGa20bbtjg6u4tHOEUdw_tjsq8qO6SboZCHB1NPgRicObSOCs19V0m3fCxtGSdc9cP-_PoWIe2Og"
     },
     {
-      "name": "DtacTrue Twitter package",
+       "country": "Thailand 🇹🇭",
+      "name": "TH Server 01",
+      "network": "Dt Twitter package",
       "config": "paolock://AZlTSGVTbn5bgaiS5goNSvCNxDYhVcP8_n5-jDbGQ7BnJ3fxFSSjHXUy4ExzGy-Tq4j3lgfWgEdn1YYM0WIAwEDN8svhX_8UjlZrFvryMSkIOIRdAp6Fmu_PVf_KkWvfgRoRIDlTjOatAIqSvzfnxad-UTvC47cX9iD3sGVOK23LV4N8FY6TMq89v8Ux-MgHHPIy_JWe_mI0xNCQkw2aaMnB8oHVIgte6IDYXid-zDhSHQCHG_gKos3PcwjrZNrfU5TSZHqiyjA4_QjguF3Hywrp5u4lsISePpFOlnnYpW756FfSs1WH8vNEUjC7fjjTu7oPMxaKtrnkON2u7UKaIHqgDY8UPtHu1zB8FOjxvSrJDoWU6XHoLyRgFi5hOm3deQcrJiJflNLJybgcIMPoR34jFqh5gFBLNcAaSOg2bhMMN0OZWfZNgOYZfetDx-_SchKLhQWKoolK0l2-AXxPNxz2XGpMu29NszXu0EqDmbs3QT6uwqzCz-HqpdVPdwKOlFN8CGHU4E-ntNlHa3BT9VMhGg2FWE7HZk6x3Bq7IvCCK76ItVHsIW4KbMYeCeeMca5-vbxcE6nsHc-7JbQjqLAhG0K1DC35hiS1XDpYjWrtefpv5amf03dd9siTg1Va-PCjpb-3ycfGhLRIx3nJ57WCwaoaHqWaZTti71gp066p1wZNXR2GlT3AU5M49QKoFN30bg-Er2H5bEp3W3KOFW2kvPWD_36Gw9PwF6e47IJOakLLN-tiKMkYKfjkWV8uq2HkTB_XHMUHaqOyZe__j3DD-7efYNO7btGZkoos2HRhcIUFqkE_Ktk6WQi4heekxaOhgUVoKuiB7MxK_a6_DNqXG0GK9xnb3p81vjjizlrtcDjWrvjiN-_zVr0jAVZgU9Tty349sld78jjX3PikN2y3kD1evWBHe48ufEvOY6xKr_5xPjhUtv4TF_4YOA6FI012YSmoBwlEtB95bB636xtITEKemJ0EWv-rVoD_Rx-pg0F9MVwbMxplp_1rQpo"
     }
   ]
